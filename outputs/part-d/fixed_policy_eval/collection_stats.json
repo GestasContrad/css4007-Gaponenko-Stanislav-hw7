@@ -1,0 +1,35 @@
+[
+  {
+    "seed": 11,
+    "games": 10000,
+    "completed_games": 10000,
+    "cutoffs": 0,
+    "transitions": 17958,
+    "wins": 2991,
+    "losses": 6415,
+    "draws": 594,
+    "mean_reward": -0.3424
+  },
+  {
+    "seed": 22,
+    "games": 10000,
+    "completed_games": 10000,
+    "cutoffs": 0,
+    "transitions": 18036,
+    "wins": 2940,
+    "losses": 6447,
+    "draws": 613,
+    "mean_reward": -0.3507
+  },
+  {
+    "seed": 33,
+    "games": 10000,
+    "completed_games": 10000,
+    "cutoffs": 0,
+    "transitions": 17912,
+    "wins": 2904,
+    "losses": 6489,
+    "draws": 607,
+    "mean_reward": -0.3585
+  }
+]

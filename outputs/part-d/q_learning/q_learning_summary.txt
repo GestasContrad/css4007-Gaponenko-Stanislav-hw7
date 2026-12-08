@@ -1,0 +1,30 @@
+============================================================================================
+PART D (2/2): Q-LEARNING TRAINING & FROZEN EVALUATION SUMMARY
+Gymnasium version: 1.4.0
+============================================================================================
+
+Training summary (50,000 games each, alpha=0.1, gamma=1.0):
+  eps=0.2, seed=11: cutoffs=0, visited (s,a)=559/560, states with BOTH actions tried=279/280, first_1k_mean=-0.1620, last_1k_mean=-0.1200
+  eps=0.2, seed=22: cutoffs=0, visited (s,a)=560/560, states with BOTH actions tried=280/280, first_1k_mean=-0.2340, last_1k_mean=-0.1470
+  eps=0.2, seed=33: cutoffs=0, visited (s,a)=560/560, states with BOTH actions tried=280/280, first_1k_mean=-0.2320, last_1k_mean=-0.1380
+  eps=0.0, seed=11: cutoffs=0, visited (s,a)=544/560, states with BOTH actions tried=264/280, first_1k_mean=-0.2160, last_1k_mean=-0.0610
+  eps=0.0, seed=22: cutoffs=0, visited (s,a)=539/560, states with BOTH actions tried=259/280, first_1k_mean=-0.1680, last_1k_mean=-0.1070
+  eps=0.0, seed=33: cutoffs=0, visited (s,a)=539/560, states with BOTH actions tried=259/280, first_1k_mean=-0.1160, last_1k_mean=-0.0640
+
+Frozen Evaluation (10,000 new games each, greedy, no exploration, no updates):
+| Training seed | Policy / epsilon | Evaluation seed | Wins | Losses | Draws | Cut-offs | Mean reward |
+| --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 11 | Fixed baseline (hit < 20) | 1011 | 2962 | 6462 | 576 | 0 | -0.3500 |
+| 11 | Q-learning (eps=0.2) | 1011 | 4204 | 4894 | 902 | 0 | -0.0690 |
+| 11 | Q-learning (eps=0.0) | 1011 | 4102 | 4900 | 998 | 0 | -0.0798 |
+| 22 | Fixed baseline (hit < 20) | 1022 | 2935 | 6481 | 584 | 0 | -0.3546 |
+| 22 | Q-learning (eps=0.2) | 1022 | 4209 | 4847 | 944 | 0 | -0.0638 |
+| 22 | Q-learning (eps=0.0) | 1022 | 4161 | 4909 | 930 | 0 | -0.0748 |
+| 33 | Fixed baseline (hit < 20) | 1033 | 2950 | 6496 | 554 | 0 | -0.3546 |
+| 33 | Q-learning (eps=0.2) | 1033 | 4178 | 4941 | 881 | 0 | -0.0763 |
+| 33 | Q-learning (eps=0.0) | 1033 | 4227 | 4877 | 896 | 0 | -0.0650 |
+
+Mean across 3 evaluation seeds:
+  Fixed baseline (hit < 20)   : mean=-0.3531, std=0.0022, per-seed=[-0.35, -0.3546, -0.3546]
+  Q-learning (eps=0.2)        : mean=-0.0697, std=0.0051, per-seed=[-0.069, -0.0638, -0.0763]
+  Q-learning (eps=0.0)        : mean=-0.0732, std=0.0061, per-seed=[-0.0798, -0.0748, -0.065]
